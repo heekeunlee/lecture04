@@ -408,7 +408,7 @@ export default function App() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.2 }}
           >
-            <span className="header-tag">첨단 공정기술 엔지니어를 위한 바이브 코딩 실전</span>
+            <span className="header-tag">AI를 지휘하는 스마트한 엔지니어의 시작</span>
           </motion.div>
         </div>
 
@@ -418,10 +418,9 @@ export default function App() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
         >
-          <h1>바이브 코딩 4강:<br /><mark>데이터 정제 마스터</mark></h1>
+          <h1>Ch.4 데이터 정제 마스터</h1>
           <p className="subtitle">
-            반도체·디스플레이·2차전지 설비 센서 데이터의 결측치·이상치·노이즈를<br />
-            AI 알고리즘으로 자동 정제하는 도구를 바이브 코딩으로 만드는 실전 수업
+            반도체·디스플레이·2차전지 설비 센서 데이터의 결측치·이상치·노이즈를 AI 알고리즘으로 자동 정제하는 실전 수업
           </p>
           <div className="lesson-meta" aria-label="강의 메타 정보">
             <span>40분</span>
